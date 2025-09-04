@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wordlist • About</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;">
+      <div class="brand">📚 Wordlist</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a class="active" href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h1>About</h1>
+      <p>
+        This site presents a simple, fast, offline word list.
+        It’s built with plain HTML and CSS so it loads anywhere—no frameworks needed.
+      </p>
+      <p>
+        To update the list, regenerate the <code>&lt;li&gt;</code> items from your text file
+        and paste them into <code>index.html</code>.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Wordlist</div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

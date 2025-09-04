@@ -1,0 +1,89 @@
+/* General page styling */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+
+  /* parchment-like background */
+  background: #f8f1d9;
+  background-image: 
+    radial-gradient(circle at top left, #fffbe9 0%, #f8f1d9 100%),
+    repeating-linear-gradient(45deg, rgba(255,255,255,0.05) 0px, rgba(255,255,255,0.05) 2px, transparent 2px, transparent 4px);
+}
+
+/* Title Page */
+.title-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+  /* darker parchment to stand out */
+  background: #f3e5ab;
+  background-image: 
+    radial-gradient(circle at center, #fffdf5 0%, #f3e5ab 100%),
+    repeating-linear-gradient(45deg, rgba(255,255,255,0.08) 0px, rgba(255,255,255,0.08) 2px, transparent 2px, transparent 4px);
+  border-bottom: 2px solid #d1c7a3;
+}
+
+.site-title {
+  font-family: 'Cinzel Decorative', "Times New Roman", serif;
+  font-size: 3.5rem;
+  letter-spacing: 3px;
+  font-weight: bold;
+  color: #2c2c54;
+  text-shadow: 2px 2px 4px #aaa;
+  text-align: center;
+}
+
+/* Navigation */
+header {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(4px);
+  border-bottom: 2px solid #ddd;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  text-align: center;
+}
+
+nav a {
+  color: #2c3e50;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main Content */
+main {
+  padding: 20px;
+}
+
+h2 {
+  color: #2c2c54;
+  border-bottom: 2px solid #bbb;
+  padding-bottom: 5px;
+  margin-top: 30px;
+}
+
+/* Word list */
+ol {
+  margin-left: 20px;
+}
+
+ol li {
+  margin-bottom: 10px;
+}
+
+ol li b {
+  color: #0056b3;
+}
